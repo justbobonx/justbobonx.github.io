@@ -8,12 +8,19 @@
   },
   "projects": [
     {
-      "name": "Bio Tank",
+      "name": "Foxes",
       "type": "feature",
+      "image": "images/foxes/foxes_splash.png",
+      "text": "Based on the classic Star Battle logic puzzle.  My wife loves litte puzzle games, so I made her a free version.  But then I went all out.  Mine is fox themed, I added procedurally created levels, a full hint system, and even extra variant rules like terrain and extra creatures.  It turned out great!",
+      "url": "https://terminalcore.com/foxes/"
+    },
+    {
+      "name": "Bio Tank",
+      "type": "recent",
       "image": "images/Bio Tank.png",
       "text": "Behaviors over hardcoding. Bubbles merge, munchers almost flock, meat eaters keep the tank self-regulating. Emergent and pretty — hit tab for debug stats.",
       "url": "https://terminalcore.com/Bio%20Tank.html"
-    },    
+    },
     {
       "name": "Geocentric Heliocentric with Orbit Trails",
       "type": "recent",
@@ -23,7 +30,7 @@
     },
     {
       "name": "War of the Planetoids",
-      "type": "recent",
+      "type": "rest",
       "image": "images/War of the Planetoids.png",
       "text": "Arcade duel that's been on my mind for years. Circles became shapes, an AI opponent kept pace, and the sound is all HTML5 audio.",
       "url": "https://terminalcore.com/War%20of%20the%20Planetoids.html"
@@ -34,7 +41,7 @@
       "image": "images/Grok in the Wind.png",
       "text": "Custom white-noise machine: sixteen band-pass channels, per-band gain and slow LFOs. My windy background for days — randomize, tweak, save to JSON.",
       "url": "https://terminalcore.com/Grok%20in%20the%20Wind.html",
-      "hidden":true
+      "hidden": true
     }
   ]
 }
